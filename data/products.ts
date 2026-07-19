@@ -1,0 +1,78 @@
+import type { Product } from '@tokoqu/shared/types'
+
+const img = (id: string) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=600&q=70`
+
+export const products: Product[] = [
+  {
+    id: 'laundry-1',
+    name: 'Cuci Setrika',
+    description: 'Layanan cuci + setrika kilat. Bersih, rapi, harum, dan siap pakai. Express 1x24 jam.',
+    price: 6000,
+    category: 'Laundry Reguler',
+    image: img('photo-1582735689369-4fe89db7114c'), 
+    available: true,
+  },
+  {
+    id: 'laundry-2',
+    name: 'Setrika Saja',
+    description: 'Khusus setrika pakaian yang sudah dicuci. Rapi, presisi, dan cepat. Express 3 jam.',
+    price: 4000,
+    category: 'Laundry Reguler',
+    image: img('photo-1582735689369-4fe89db7114c'),
+    available: true,
+  },
+  {
+    id: 'laundry-3',
+    name: 'Cuci Kering',
+    description: 'Layanan cuci kering profesional. Aman untuk bahan-bahan khusus dan delicate.',
+    price: 4000,
+    category: 'Laundry Reguler',
+    image: img('photo-1582735689369-4fe89db7114c'),
+    available: true,
+  },
+  {
+    id: 'laundry-4',
+    name: 'Cuci Karpet',
+    description: 'Pembersihan karpet menyeluruh. Bebas debu, noda, dan bau. Perhitungan per meter.',
+    price: 10000,
+    category: 'Laundry Khusus',
+    image: img('photo-1582735689369-4fe89db7114c'),
+    available: true,
+  },
+  {
+    id: 'laundry-5',
+    name: 'Cuci Helm',
+    description: 'Pembersihan helm profesional. Steril, wangi, dan bebas bakteri. Express 1x24 jam.',
+    price: 15000,
+    category: 'Laundry Khusus',
+    image: img('photo-1582735689369-4fe89db7114c'),
+    available: true,
+  },
+  {
+    id: 'laundry-6',
+    name: 'Cuci Boneka',
+    description: 'Cuci boneka dengan bahan lembut dan aman. Mulai dari Rp10.000 - Rp25.000 tergantung ukuran boneka.',
+    price: 10000,
+    category: 'Laundry Khusus',
+    image: img('photo-1582735689369-4fe89db7114c'),
+    available: true,
+  },
+  {
+    id: 'laundry-7',
+    name: 'Cuci Sepatu',
+    description: 'Cuci sepatu dengan hasil bersih maksimal. Mulai dari Rp20.000 - Rp35.000 per pasang tergantung jenis & bahan.',
+    price: 20000,
+    category: 'Laundry Khusus',
+    image: img('photo-1582735689369-4fe89db7114c'),
+    available: true,
+  },
+  {
+    id: 'laundry-8',
+    name: 'Cuci Sprei / Bed Cover',
+    description: 'Pencucian sprei dan bed cover higienis. Bebas tungau dan noda membandel. Mulai dari Rp10.000 - Rp25.000 per pcs tergantung ukuran.',
+    price: 10000,
+    category: 'Laundry Khusus',
+    image: img('photo-1582735689369-4fe89db7114c'),
+    available: true,
+  },
+]

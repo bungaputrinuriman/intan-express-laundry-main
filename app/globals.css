@@ -1,0 +1,124 @@
+@import 'tailwindcss';
+@import '@tokoqu/theme/theme.css';
+
+@source '../node_modules/@tokoqu/ui/dist';
+@source '../node_modules/@tokoqu/cms/dist';
+
+/*
+ * Intan Express Laundry — "Energetic Clean Express"
+ * 
+ * Tema: Biru air/teal segar dengan aksen oranye energi
+ * - Modern, bersih, profesional
+ * - Menekankan kecepatan (express) dan kualitas higienis
+ * - Font: Outfit untuk heading, Inter untuk body
+ * - Border radius: 4px-12px (presisi & modern)
+ */
+:root {
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  --color-surface: #F0FDFA;        
+  --color-surface-muted: #CCFBF1;  
+  --color-border: #99F6E4;         
+  --color-foreground: #042F2E;    
+  --color-foreground-muted: #0D9488; 
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-outfit), ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-optical-sizing: auto;
+  font-weight: 700; 
+  letter-spacing: -0.02em; 
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+  font-optical-sizing: auto;
+}
+
+.badge-express {
+  display: inline-block;
+  background: #F97316; 
+  color: white;
+  font-size: 0.625rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-sm);
+  box-shadow: 0 2px 8px rgba(249, 115, 22, 0.3);
+}
+
+.accent-underline {
+  border-bottom: 3px solid #F97316; 
+  padding-bottom: 0.25rem;
+}
+
+.hover-express {
+  transition: all 0.2s ease;
+}
+.hover-express:hover {
+  background: #F97316;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(249, 115, 22, 0.4);
+}
+
+.gradient-teal {
+  background: linear-gradient(135deg, #0369A1 0%, #0D9488 50%, #14B8A6 100%);
+}
+
+html {
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-foreground);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.text-accent {
+  color: #F97316;
+}
+
+.text-primary {
+  color: #0369A1;
+}
+
+.bg-surface-teal {
+  background: var(--color-surface);
+}
+.bg-teal-light {
+  background: var(--color-surface-muted);
+}
+.bg-teal {
+  background: #0D9488;
+}
+.bg-teal-dark {
+  background: #042F2E;
+}
+
+.border-teal {
+  border-color: var(--color-border);
+}
